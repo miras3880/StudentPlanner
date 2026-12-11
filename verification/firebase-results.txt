@@ -1,0 +1,7 @@
+create 200
+read 200
+other account denied 403
+anonymous denied 403
+update 200
+delete 200
+gone 404

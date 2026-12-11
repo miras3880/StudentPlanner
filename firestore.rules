@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/goals/{goal} {
+      function owner() { return request.auth != null && request.auth.uid == uid; }
+      function valid() {
+        return request.resource.data.keys().hasOnly(['title', 'done'])
+          && request.resource.data.title is string && request.resource.data.title.size() > 0
+          && request.resource.data.title.size() <= 160 && request.resource.data.done is bool;
+      }
+      allow read, delete: if owner();
+      allow create, update: if owner() && valid();
+    }
+  }
+}

@@ -1,0 +1,17 @@
+00:00 +0: loading /workspace/work/StudentPlanner/test/planner_test.dart
+00:00 +0: /workspace/work/StudentPlanner/test/planner_test.dart: holiday JSON round trip
+00:00 +1: /workspace/work/StudentPlanner/test/planner_test.dart: holiday date format
+00:00 +2: /workspace/work/StudentPlanner/test/planner_test.dart: malformed date rejected
+00:00 +3: /workspace/work/StudentPlanner/test/planner_test.dart: missing name rejected
+00:00 +4: /workspace/work/StudentPlanner/test/planner_test.dart: REST country, year, UTF-8 and order
+00:00 +5: /workspace/work/StudentPlanner/test/planner_test.dart: empty holiday response
+00:00 +6: /workspace/work/StudentPlanner/test/planner_test.dart: REST server error
+00:00 +7: /workspace/work/StudentPlanner/test/planner_test.dart: REST malformed JSON
+00:00 +8: /workspace/work/StudentPlanner/test/planner_test.dart: SQLite model preserves deadline
+00:00 +9: /workspace/work/StudentPlanner/test/planner_test.dart: SQLite model preserves priority
+00:00 +10: /workspace/work/StudentPlanner/test/planner_test.dart: completion preserves title
+00:00 +11: /workspace/work/StudentPlanner/test/planner_test.dart: completed bit saved
+00:00 +12: /workspace/work/StudentPlanner/test/planner_test.dart: empty plan progress
+00:00 +13: loading /workspace/work/StudentPlanner/test/widget_test.dart
+00:02 +13: /workspace/work/StudentPlanner/test/widget_test.dart: Weekly plan changes weeks and keeps recurring lessons
+00:07 +14: All tests passed!
